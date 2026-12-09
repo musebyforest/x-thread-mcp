@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.musebyforest/x-thread-mcp",
+  "title": "X Thread Reader",
+  "description": "Read public X posts, full author threads, and X Articles as text or JSON. No login or API key.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/musebyforest/x-thread-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "x-thread-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "uvx"
+    }
+  ]
+}
