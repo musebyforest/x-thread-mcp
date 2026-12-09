@@ -10,13 +10,14 @@
   },
   "packages": [
     {
-      "registryType": "pypi",
-      "identifier": "x-thread-mcp",
+      "registryType": "mcpb",
+      "registryBaseUrl": "https://github.com",
+      "identifier": "https://github.com/musebyforest/x-thread-mcp/releases/download/v0.1.0/x-thread-mcp-0.1.0.mcpb",
       "version": "0.1.0",
+      "fileSha256": "539a813a7d6d6413183ee5744e69bd0cedcafeff7ad6ca0c061240a4bb4a7ae9",
       "transport": {
         "type": "stdio"
-      },
-      "runtimeHint": "uvx"
+      }
     }
   ]
 }
